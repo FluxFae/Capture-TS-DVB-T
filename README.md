@@ -189,22 +189,13 @@ venv\Scripts\python.exe -m unittest discover -s tests -t . -v
 
 ## 🛠️ Built with Gentle Shell
 
-This project was written by [Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell),
-a coding agent for controlled development built for Pi — not by free-form prompting. The
-workflow it enforces left its evidence in the repository:
+<a href="https://github.com/Gentleman-Programming/gentle-ai">
+  <img width="220" src="https://raw.githubusercontent.com/Gentleman-Programming/gentle-ai/main/docs/assets/brand/built-with-gentle-ai.png" alt="Built with Gentle-AI" />
+</a>
 
-- **Requirements before code.** A change starts as numbered requirements that quote the
-  operator's own words, plus a task list and a log of every correction. They are kept as
-  local change documents while the work is in flight, so a decision can be traced back to
-  the request that produced it.
-- **One task, one reviewable commit.** Each task closed with its code, its tests and its
-  documentation in a single Conventional Commit.
-- **Test-first with observed evidence.** The suite grew from zero to 202 tests as the
-  features landed, with the failing test written before the fix.
-- **Verification against the real device.** Fixes were confirmed on air with a Hauppauge
-  WinTV-soloHD — 674 MHz (DVB-T) and 626 MHz (DVB-T2) — not only against mocks.
-- **Context that survives a session.** Decisions, dead ends and corrections were
-  recorded, so a later session resumed the work instead of re-litigating it.
+Written with [Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell), a coding
+agent for controlled development built for Pi: requirements before code, one reviewable
+commit per task, and tests written before the fix and confirmed on real hardware.
 
 The operator stays in charge: what to build, when to commit, when to release and the
 final call on every change are human decisions, and the agent is the tool that carries
